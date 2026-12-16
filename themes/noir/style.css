@@ -1,0 +1,39 @@
+.noir { --measure:min(88%,1560px) }
+.noir .brand { letter-spacing:.12em }
+.header[data-layout=noir] nav { margin:auto }
+.header[data-layout=noir] .language { margin-left:0 }
+.hero[data-layout=noir] .wrap { grid-template-columns:44% 1fr; gap:3%; padding-top:0 }
+.hero[data-layout=noir] img { aspect-ratio:.94; object-position:50% 16%; max-height:940px }
+.hero[data-layout=noir] h1 { font-size:clamp(54px,7.7vw,150px); line-height:.92; margin-block:.32em }
+.hero[data-layout=noir] p { max-width:39ch }
+[data-layout=noir] .button { padding:12px 0; border-bottom:1px solid currentColor; color:var(--action); background:none; gap:2.4em }
+.portfolio[data-layout=noir] .wrap { border-top:1px solid var(--line) }
+[data-layout=noir] .cases { grid-template-columns:1.25fr 1fr; gap:9% }
+[data-layout=noir] .cases article:nth-child(even) { margin-top:22% }
+[data-layout=noir] .cases img { aspect-ratio:1 }
+[data-layout=noir] .offerings { display:block }
+[data-layout=noir] .offerings article { display:grid; grid-template-columns:8% 36% 1fr; gap:2%; padding-block:2em }
+[data-layout=noir] .offerings h3 { font-size:clamp(32px,3.4vw,64px); margin:0 }
+[data-layout=noir] .photos { grid-template-columns:repeat(3,1fr); align-items:center; gap:3% }
+[data-layout=noir] .photos img { aspect-ratio:.76 }
+[data-layout=noir] .photos a:nth-child(even) img { aspect-ratio:1 }
+.contacts[data-layout=noir] .wrap { display:block }
+.contacts[data-layout=noir] .channels { gap:0; border-top:1px solid var(--line) }
+.contacts[data-layout=noir] .channel { flex:auto; justify-content:flex-start; font:500 clamp(24px,2.6vw,44px) var(--heading); padding:24px 0; border:0; border-bottom:1px solid var(--line) }
+.contacts[data-layout=noir] .channel svg { font-size:20px; color:var(--action) }
+@media(max-width:1000px) {
+  .header[data-layout=noir] .language { margin-left:auto }
+  .hero[data-layout=noir] img { aspect-ratio:.74 }
+}
+@media(max-width:740px) {
+  .hero[data-layout=noir] .wrap { grid-template-columns:100%; gap:32px; padding-top:24px }
+  .hero[data-layout=noir] h1 { font-size:clamp(48px,14vw,78px) }
+  .hero[data-layout=noir] img { aspect-ratio:1.04 }
+  [data-layout=noir] .cases { grid-template-columns:1fr; gap:40px }
+  [data-layout=noir] .cases article:nth-child(even) { margin:0 }
+  [data-layout=noir] .offerings article { grid-template-columns:auto 1fr; gap:12px 20px }
+  [data-layout=noir] .offerings p { grid-column:2 }
+  [data-layout=noir] .photos { grid-template-columns:1fr 1fr; gap:12px }
+  [data-layout=noir] .photos a:first-child { grid-column:1/-1 }
+  [data-layout=noir] .photos a img { aspect-ratio:1 }
+}

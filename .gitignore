@@ -1,0 +1,6 @@
+dist/
+exports/
+node_modules/
+__pycache__/
+clients/
+assets/client/

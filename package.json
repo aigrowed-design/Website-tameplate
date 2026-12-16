@@ -1,0 +1,14 @@
+{
+  "name": "qalyp-static",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "node scripts/build.js",
+    "export": "node scripts/export.js",
+    "test": "node tests/generate.test.js",
+    "preview": "python3 -m http.server 8000 --bind 0.0.0.0 --directory dist",
+    "test:browser": "python3 tests/browser.py"
+  }
+}
